@@ -1,0 +1,34 @@
+# =========================
+# Foundry / Solidity Project
+# =========================
+
+# Build outputs
+/out/
+/cache/
+/broadcast/
+
+# Dependencies (always install with forge install)
+lib/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.iml
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node.js (if frontend added later)
+node_modules/
+dist/
